@@ -34,6 +34,7 @@ type ApiChapter = {
   chapterOrder: number;
   paywallStatus?: string | null;
   paid?: boolean;
+  tier?: number | null;
   publishTime?: number | null;
   content?: string | null;
   authorNote?: string | null;
@@ -44,7 +45,7 @@ class BotiTranslationPlugin implements Plugin.PluginBase {
   name = 'Boti Translation';
   icon = 'src/en/botitranslation/icon.png';
   site = SITE;
-  version = '1.0.0';
+  version = '1.0.1';
 
   pluginSettings = {
     hideLocked: {
@@ -170,8 +171,13 @@ class BotiTranslationPlugin implements Plugin.PluginBase {
     return books.map(b => this.toItem(b));
   }
 
+  /**
+   * Same rule as the website: only "charge" chapters and subscription-tier
+   * chapters are locked. Other statuses (such as "1") are readable.
+   */
   private isLocked(c: ApiChapter): boolean {
-    return !!c.paywallStatus && c.paywallStatus !== 'free' && !c.paid;
+    if (c.paid) return false;
+    return c.paywallStatus === 'charge' || (!!c.tier && c.tier > 0);
   }
 
   async parseNovel(novelPath: string): Promise<Plugin.SourceNovel> {
