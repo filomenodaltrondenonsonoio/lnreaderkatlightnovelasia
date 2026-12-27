@@ -15,6 +15,7 @@ A plugin repository for [LNReader](https://github.com/lnreader/lnreader).
 | Lunox Novels | https://lunoxscans.com |
 | Curspe | https://curspe.com/novels/ |
 | Golden Novel | https://goldennovel.com |
+| Deadly Translations | https://deadlytranslations.lol |
 
 ## Install in LNReader
 
@@ -24,7 +25,7 @@ A plugin repository for [LNReader](https://github.com/lnreader/lnreader).
    https://raw.githubusercontent.com/filomenodaltrondenonsonoio/lnreaderkatlightnovelasia/plugins/v3.0.0/.dist/plugins.min.json
    ```
 
-2. Open **Browse → Available** and install *Kat Reading Cafe*, *LightNovelAsia*, *Novels Haven*, *Fenrir Realm (WebView)*, *No Bad Novel*, *Boti Translation*, *Azure Chronicles*, *Nova Translations*, *Lunox Novels*, *Curspe* and *Golden Novel*.
+2. Open **Browse → Available** and install *Kat Reading Cafe*, *LightNovelAsia*, *Novels Haven*, *Fenrir Realm (WebView)*, *No Bad Novel*, *Boti Translation*, *Azure Chronicles*, *Nova Translations*, *Lunox Novels*, *Curspe*, *Golden Novel* and *Deadly Translations*.
 
 The repository must stay public, or LNReader can't download the plugins.
 
@@ -36,6 +37,10 @@ browsing, search, your library and chapter lists in the app. For chapter text it
 page in a hidden WebView, the site runs its own check, and the plugin reads the finished page. On app versions
 without it, opening a chapter shows a short note, and the WebView (globe) button opens it on the site. It has its own id (`fenrirRealmWeb`), so it
 can be installed next to the official Fenrir plugin and official updates won't replace it.
+
+## Deadly Translations
+
+The site's host runs a quick JavaScript browser check before any page. The plugin does not solve it itself: if the app says so, open the site in WebView (globe icon), wait for the page to show, then go back. The host's cookie lasts about 6 hours.
 
 ## Locked chapters
 
