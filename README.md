@@ -16,6 +16,7 @@ A plugin repository for [LNReader](https://github.com/lnreader/lnreader).
 | Curspe | https://curspe.com/novels/ |
 | Golden Novel | https://goldennovel.com |
 | Deadly Translations | https://deadlytranslations.lol |
+| iNovel Translation | https://inoveltranslation.com |
 
 ## Install in LNReader
 
@@ -25,7 +26,7 @@ A plugin repository for [LNReader](https://github.com/lnreader/lnreader).
    https://raw.githubusercontent.com/filomenodaltrondenonsonoio/lnreaderkatlightnovelasia/plugins/v3.0.0/.dist/plugins.min.json
    ```
 
-2. Open **Browse → Available** and install *Kat Reading Cafe*, *LightNovelAsia*, *Novels Haven*, *Fenrir Realm (WebView)*, *No Bad Novel*, *Boti Translation*, *Azure Chronicles*, *Nova Translations*, *Lunox Novels*, *Curspe*, *Golden Novel* and *Deadly Translations*.
+2. Open **Browse → Available** and install *Kat Reading Cafe*, *LightNovelAsia*, *Novels Haven*, *Fenrir Realm (WebView)*, *No Bad Novel*, *Boti Translation*, *Azure Chronicles*, *Nova Translations*, *Lunox Novels*, *Curspe*, *Golden Novel*, *Deadly Translations* and *iNovel Translation*.
 
 The repository must stay public, or LNReader can't download the plugins.
 
